@@ -1,0 +1,109 @@
+{
+ "knob": "heads",
+ "value": "heads",
+ "label": "head count",
+ "baseline": "False",
+ "baseline_label": "the default setting",
+ "rows": [
+  "runs/index_rows.jsonl",
+  "runs/new.jsonl"
+ ],
+ "fix": {
+  "data": [
+   "fineweb_v1024"
+  ],
+  "seq": [
+   64
+  ],
+  "layers": [
+   2
+  ]
+ },
+ "family_free": [],
+ "controls": [],
+ "min_values": 3,
+ "values": [
+  1.0,
+  2.0,
+  4.0,
+  8.0,
+  16.0
+ ],
+ "profile": [
+  "lr"
+ ],
+ "profile_min": 3,
+ "axis": "d",
+ "rules": {
+  "group_free": [],
+  "anchor": {
+   "d": 128
+  },
+  "list": [
+   {
+    "name": "head size 64",
+    "cite": "Vaswani et al. 2017",
+    "arxiv": "1706.03762",
+    "ref": "Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., and Polosukhin, I. Attention is all you need. NeurIPS 2017. arXiv:1706.03762.",
+    "about": "heads = width / 64, the transformer and GPT-2 default",
+    "predict": "d/64"
+   },
+   {
+    "name": "head size 128",
+    "cite": "Touvron et al. 2023",
+    "arxiv": "2302.13971",
+    "ref": "Touvron, H., Lavril, T., Izacard, G., et al. LLaMA: Open and efficient foundation language models. arXiv:2302.13971, 2023.",
+    "about": "heads = width / 128, the LLaMA default",
+    "predict": "d/128"
+   },
+   {
+    "name": "head size 256",
+    "cite": "Gemma Team 2024",
+    "arxiv": "2403.08295",
+    "ref": "Gemma Team. Gemma: Open models based on Gemini research and technology. arXiv:2403.08295, 2024.",
+    "about": "heads = width / 256, the Gemma 2B choice",
+    "predict": "d/256"
+   },
+   {
+    "name": "one head",
+    "cite": "Michel et al. 2019",
+    "arxiv": "1905.10650",
+    "ref": "Michel, P., Levy, O., and Neubig, G. Are sixteen heads really better than one? NeurIPS 2019. arXiv:1905.10650.",
+    "about": "a single head at every width",
+    "predict": "1"
+   },
+   {
+    "name": "many heads (head size 8)",
+    "cite": "Brown et al. 2022",
+    "arxiv": "2210.00640",
+    "ref": "Brown, J. R., Zhao, Y., Shumailov, I., and Mullins, R. D. Wide attention is the way forward for transformers? arXiv:2210.00640, 2022.",
+    "about": "as many heads as the smallest head size allows (width / 8)",
+    "predict": "d/8"
+   }
+  ],
+  "fit": false
+ },
+ "figure1": {
+  "layout": "sweeps+best-vs-axis",
+  "legend_out": true
+ },
+ "paper": {
+  "closest": {
+   "cite": "Boya et al.",
+   "year": "2026",
+   "arxiv": "2610.19966",
+   "title": "Choosing the number of attention heads from intrinsic dimension: a small-scale study",
+   "what": "how well the intrinsic dimension of DistilBERT token embeddings picks the head count of a small encoder on WikiText-2",
+   "gap": "the best head count at each width for language modelling under Muon, each head count at its own best learning rate"
+  },
+  "title": "Under Muon, Small Models Want Few Attention Heads of Size 64-128",
+  "finding": "At widths 128 and 256, heads of size 64 to 128 give the lowest loss, and splitting the same width into heads of size 8 costs 0.12 loss; at widths 32 and 64 the head count changes loss by at most 0.01.",
+  "fig2_takeaway": "Many small heads lose most at widths 128 and 256.",
+  "claims": [
+   "**Few, wide heads win once the model is wide enough.** At width 128 one head (size 128) is best and 16 heads of size 8 lose 0.119; at width 256 four heads of size 64 are best and 32 heads lose 0.117. At widths 32 and 64 every head count is within 0.010 of the best (Section 3.1).",
+   "**A fixed head size of 128 predicts the best count most closely.** Setting heads = width / 128, the LLaMA default, loses 0.005 loss on average; the GPT-2 head size of 64 loses 0.013, and the most heads the width allows (head size 8) loses 0.062 (Section 3.2).",
+   "**The head count starts to matter only after attention has trained.** In reused 100-step sweeps (half the tokens, no QK-norm) the head count moves loss by 0.003 at width 64 and 0.016 at width 128, against 0.010 and 0.119 at 200 steps (Section 3.3)."
+  ],
+  "who": "anyone who picks the head count of a small Muon model and wants to skip a head-count sweep."
+ }
+}

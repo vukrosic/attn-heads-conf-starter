@@ -1,0 +1,717 @@
+{
+ "axis": "d",
+ "slope": null,
+ "slope_se": null,
+ "n_fit": 1,
+ "groups": [
+  {
+   "key": {
+    "accum": 1,
+    "autocast": "none",
+    "batch": 8,
+    "contig": 0,
+    "data": "fineweb_v1024",
+    "decay": 0.2,
+    "decay_shape": "linear",
+    "emb_lr": null,
+    "eval_seq": 0,
+    "eval_tokens": 16384,
+    "facts": 0,
+    "facts_end": 1.0,
+    "facts_kmax": 16,
+    "facts_per_bin": 64,
+    "facts_start": 0.0,
+    "ff_mult": 2.6666666666666665,
+    "head_lr": null,
+    "init_std": 0.02,
+    "layers": 2,
+    "min_lr_frac": 0.0,
+    "mom_warmup": 0.0,
+    "momentum": 0.95,
+    "muon_batch": 0,
+    "muon_mult": 1.0,
+    "muon_scale": "max",
+    "nesterov": 1,
+    "norm_lr": null,
+    "pad_vocab": 0,
+    "qk_norm": 1,
+    "repeat_shift": 0,
+    "res_alpha": 0.0,
+    "sched": "cos",
+    "seq": 64,
+    "seq_cycles": 8,
+    "seq_ramp": "geo",
+    "seq_start": 0,
+    "seq_warm": 0.0,
+    "skip_batches": 0,
+    "steps": 200,
+    "unigram_logit": 0,
+    "unique_offset": 0,
+    "unique_tokens": 0,
+    "warmup": 0.05,
+    "warmup_on": "all",
+    "warmup_steps": -1,
+    "wd": 0.0,
+    "zloss": 0.0
+   },
+   "anchor_x": 128,
+   "anchor_best": 1,
+   "sweeps": [
+    {
+     "x": 32,
+     "best": 4,
+     "edge": "high",
+     "params": 92448,
+     "tokens": 102400,
+     "loss_min": 4.81622,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 8,
+      "contig": 0,
+      "d": 32,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 200,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       1,
+       4.82148
+      ],
+      [
+       2,
+       4.8218
+      ],
+      [
+       4,
+       4.81622
+      ]
+     ]
+    },
+    {
+     "x": 64,
+     "best": 1,
+     "edge": "low",
+     "params": 238144,
+     "tokens": 102400,
+     "loss_min": 4.77543,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 8,
+      "contig": 0,
+      "d": 64,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 200,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       1,
+       4.77543
+      ],
+      [
+       2,
+       4.78477
+      ],
+      [
+       4,
+       4.78363
+      ],
+      [
+       8,
+       4.7853
+      ]
+     ]
+    },
+    {
+     "x": 128,
+     "best": 1,
+     "edge": "low",
+     "params": 664704,
+     "tokens": 102400,
+     "loss_min": 4.70443,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 8,
+      "contig": 0,
+      "d": 128,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 200,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       1,
+       4.70443
+      ],
+      [
+       2,
+       4.75057
+      ],
+      [
+       4,
+       4.77658
+      ],
+      [
+       8,
+       4.81772
+      ],
+      [
+       16,
+       4.82343
+      ]
+     ]
+    },
+    {
+     "x": 256,
+     "best": 3.289459274425079,
+     "edge": null,
+     "params": 2132224,
+     "tokens": 102400,
+     "loss_min": 4.68995,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 8,
+      "contig": 0,
+      "d": 256,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 200,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       1,
+       4.71087
+      ],
+      [
+       2,
+       4.70274
+      ],
+      [
+       4,
+       4.68995
+      ],
+      [
+       8,
+       4.73587
+      ],
+      [
+       16,
+       4.78028
+      ],
+      [
+       32,
+       4.80715
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "name": "head size 64",
+   "cite": "Vaswani et al. 2017",
+   "arxiv": "1706.03762",
+   "ref": "Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., and Polosukhin, I. Attention is all you need. NeurIPS 2017. arXiv:1706.03762.",
+   "about": "heads = width / 64, the transformer and GPT-2 default",
+   "predict": "d/64",
+   "per_sweep": [
+    {
+     "x": 32,
+     "pred": 0.5,
+     "regret": 0.00526,
+     "outside": true,
+     "held_out": false,
+     "log10_err": -0.9031,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 1.0,
+     "regret": 0.0,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": false
+    },
+    {
+     "x": 128,
+     "pred": 2.0,
+     "regret": 0.04614,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.301,
+     "anchor": true
+    },
+    {
+     "x": 256,
+     "pred": 4.0,
+     "regret": 0.0,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0849,
+     "anchor": false
+    }
+   ],
+   "mean": 0.01285,
+   "mean_heldout": null,
+   "n_outside": 1,
+   "by_x": {
+    "32": {
+     "regret": 0.00526,
+     "outside": true
+    },
+    "64": {
+     "regret": 0.0,
+     "outside": false
+    },
+    "128": {
+     "regret": 0.04614,
+     "outside": false
+    },
+    "256": {
+     "regret": 0.0,
+     "outside": false
+    }
+   }
+  },
+  {
+   "name": "head size 128",
+   "cite": "Touvron et al. 2023",
+   "arxiv": "2302.13971",
+   "ref": "Touvron, H., Lavril, T., Izacard, G., et al. LLaMA: Open and efficient foundation language models. arXiv:2302.13971, 2023.",
+   "about": "heads = width / 128, the LLaMA default",
+   "predict": "d/128",
+   "per_sweep": [
+    {
+     "x": 32,
+     "pred": 0.25,
+     "regret": 0.00526,
+     "outside": true,
+     "held_out": false,
+     "log10_err": -1.2041,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.5,
+     "regret": 0.0,
+     "outside": true,
+     "held_out": false,
+     "log10_err": -0.301,
+     "anchor": false
+    },
+    {
+     "x": 128,
+     "pred": 1.0,
+     "regret": 0.0,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 256,
+     "pred": 2.0,
+     "regret": 0.01279,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.2161,
+     "anchor": false
+    }
+   ],
+   "mean": 0.00451,
+   "mean_heldout": null,
+   "n_outside": 2,
+   "by_x": {
+    "32": {
+     "regret": 0.00526,
+     "outside": true
+    },
+    "64": {
+     "regret": 0.0,
+     "outside": true
+    },
+    "128": {
+     "regret": 0.0,
+     "outside": false
+    },
+    "256": {
+     "regret": 0.01279,
+     "outside": false
+    }
+   }
+  },
+  {
+   "name": "head size 256",
+   "cite": "Gemma Team 2024",
+   "arxiv": "2403.08295",
+   "ref": "Gemma Team. Gemma: Open models based on Gemini research and technology. arXiv:2403.08295, 2024.",
+   "about": "heads = width / 256, the Gemma 2B choice",
+   "predict": "d/256",
+   "per_sweep": [
+    {
+     "x": 32,
+     "pred": 0.125,
+     "regret": 0.00526,
+     "outside": true,
+     "held_out": false,
+     "log10_err": -1.5051,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.25,
+     "regret": 0.0,
+     "outside": true,
+     "held_out": false,
+     "log10_err": -0.6021,
+     "anchor": false
+    },
+    {
+     "x": 128,
+     "pred": 0.5,
+     "regret": 0.0,
+     "outside": true,
+     "held_out": false,
+     "log10_err": -0.301,
+     "anchor": true
+    },
+    {
+     "x": 256,
+     "pred": 1.0,
+     "regret": 0.02092,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.5171,
+     "anchor": false
+    }
+   ],
+   "mean": 0.00655,
+   "mean_heldout": null,
+   "n_outside": 3,
+   "by_x": {
+    "32": {
+     "regret": 0.00526,
+     "outside": true
+    },
+    "64": {
+     "regret": 0.0,
+     "outside": true
+    },
+    "128": {
+     "regret": 0.0,
+     "outside": true
+    },
+    "256": {
+     "regret": 0.02092,
+     "outside": false
+    }
+   }
+  },
+  {
+   "name": "one head",
+   "cite": "Michel et al. 2019",
+   "arxiv": "1905.10650",
+   "ref": "Michel, P., Levy, O., and Neubig, G. Are sixteen heads really better than one? NeurIPS 2019. arXiv:1905.10650.",
+   "about": "a single head at every width",
+   "predict": "1",
+   "per_sweep": [
+    {
+     "x": 32,
+     "pred": 1,
+     "regret": 0.00526,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.6021,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 1,
+     "regret": 0.0,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": false
+    },
+    {
+     "x": 128,
+     "pred": 1,
+     "regret": 0.0,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 256,
+     "pred": 1,
+     "regret": 0.02092,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.5171,
+     "anchor": false
+    }
+   ],
+   "mean": 0.00655,
+   "mean_heldout": null,
+   "n_outside": 0,
+   "by_x": {
+    "32": {
+     "regret": 0.00526,
+     "outside": false
+    },
+    "64": {
+     "regret": 0.0,
+     "outside": false
+    },
+    "128": {
+     "regret": 0.0,
+     "outside": false
+    },
+    "256": {
+     "regret": 0.02092,
+     "outside": false
+    }
+   }
+  },
+  {
+   "name": "many heads (head size 8)",
+   "cite": "Brown et al. 2022",
+   "arxiv": "2210.00640",
+   "ref": "Brown, J. R., Zhao, Y., Shumailov, I., and Mullins, R. D. Wide attention is the way forward for transformers? arXiv:2210.00640, 2022.",
+   "about": "as many heads as the smallest head size allows (width / 8)",
+   "predict": "d/8",
+   "per_sweep": [
+    {
+     "x": 32,
+     "pred": 4.0,
+     "regret": 0.0,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 8.0,
+     "regret": 0.00987,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.9031,
+     "anchor": false
+    },
+    {
+     "x": 128,
+     "pred": 16.0,
+     "regret": 0.119,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 1.2041,
+     "anchor": true
+    },
+    {
+     "x": 256,
+     "pred": 32.0,
+     "regret": 0.1172,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.988,
+     "anchor": false
+    }
+   ],
+   "mean": 0.06152,
+   "mean_heldout": null,
+   "n_outside": 0,
+   "by_x": {
+    "32": {
+     "regret": 0.0,
+     "outside": false
+    },
+    "64": {
+     "regret": 0.00987,
+     "outside": false
+    },
+    "128": {
+     "regret": 0.119,
+     "outside": false
+    },
+    "256": {
+     "regret": 0.1172,
+     "outside": false
+    }
+   }
+  }
+ ],
+ "best_rule": "head size 128"
+}

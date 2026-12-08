@@ -1,0 +1,7 @@
+# Research direction
+
+- Question (one sentence): At a fixed width, which attention head count gives the lowest loss under Muon, and does it move with width or window length?
+- One-sentence result: At widths 128 and 256, heads of size 64 to 128 give the lowest loss, and splitting the same width into heads of size 8 costs 0.12 loss; at widths 32 and 64 the head count changes loss by at most 0.01.
+- Findings (numbers, runs, how they were checked): 184 runs (64 new), 6 sweeps; Few, wide heads win once the model is wide enough. At width 128 one head (size 128) is best and 16 heads of size 8 lose 0.119; at width 256 four heads of size 64 are best and 32 heads lose 0.117. At widths 32 and 64 every head count is within 0.010 of the best (Section 3.1). A fixed head size of 128 predicts the best count most closely. Setting heads = width / 128, the LLaMA default, loses 0.005 loss on average; the GPT-2 head size of 64 loses 0.013, and the most heads the width allows (head size 8) loses 0.062 (Section 3.2). The head count starts to matter only after attention has trained. In reused 100-step sweeps (half the tokens, no QK-norm) the head count moves loss by 0.003 at width 64 and 0.016 at width 128, against 0.010 and 0.119 at 200 steps (Section 3.3).
+- Who it is for (one sentence): Anyone who picks the head count of a small Muon model and wants to skip a head-count sweep.
+- What is not shown yet: a GPU check, sizes above 2.1M parameters, other data, longer runs.

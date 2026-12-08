@@ -1,0 +1,2 @@
+{"tag": "w2_d256_h32_lr0.01", "args": {"d": 256, "heads": 32, "layers": 2, "seq": 64, "batch": 8, "steps": 200, "lr": 0.01, "eval_tokens": 16384, "data": "fineweb_v1024"}}
+{"tag": "w2_d128_h16_lr0.01", "args": {"d": 128, "heads": 16, "layers": 2, "seq": 64, "batch": 8, "steps": 200, "lr": 0.01, "eval_tokens": 16384, "data": "fineweb_v1024"}}
